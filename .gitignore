@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.AppImage
+*.asar
+settings.json
+*.bak
+*.log
+Backups/
+session/
