@@ -1,4 +1,4 @@
-![BlackArch OPS UI project banner](assets/banner.png)
+![BlackArch OPS UI project banner](assets/blackarch-ops-ui-neon-banner.png)
 
 <h1 align="center">BlackArch OPS UI</h1>
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>

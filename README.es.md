@@ -1,4 +1,4 @@
-![Banner del proyecto BlackArch OPS UI](assets/banner.png)
+![Banner del proyecto BlackArch OPS UI](assets/blackarch-ops-ui-neon-banner.png)
 
 # BlackArch OPS UI
 
